@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eli Musics - Music from YouTube</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="audio-player">
+        <div id="youtube-player"></div>
+    </div>
+
+    <div class="sidebar">
+        <div class="logo">
+            <i class="fas fa-music"></i>
+            <span>Eli Musics</span>
+        </div>
+        <div class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-bookmark"></i>
+            <span>Your Library</span>
+        </div>
+        <div class="divider"></div>
+        <div class="nav-item">
+            <i class="fas fa-plus-square"></i>
+            <span>Create Playlist</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-heart"></i>
+            <span>Liked Songs</span>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Pesquisar por músicas, artistas ou vídeos">
+                <button id="search-button" class="search-button">Pesquisar</button>
+            </div>
+            <div class="user-profile">
+                <img src="https://placehold.co/100x100/1DB954/FFFFFF?text=U" alt="User">
+            </div>
+        </div>
+
+        <section class="results-section">
+            <h2 class="content-title">Resultados da Pesquisa</h2>
+            <div class="results-grid" id="results-grid">
+                </div>
+        </section>
+
+        <div class="author-section">
+            <h2 class="author-title">Criado por</h2>
+            <p class="author-name">Eliezer Hangalo</p>
+        </div>
+    </div>
+    
+    <div class="player">
+        <div class="now-playing">
+            <img id="player-thumbnail" src="https://placehold.co/100x100/006400/FFFFFF?text=Music" alt="Album Cover" class="now-playing-img">
+            <div class="now-playing-info">
+                <h4 id="player-title">Título da Música</h4>
+                <p id="player-artist">Nome do Artista</p>
+            </div>
+        </div>
+        
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button class="control-button"><i class="fas fa-random"></i></button>
+                <button class="control-button" id="prevBtn"><i class="fas fa-step-backward"></i></button>
+                <button class="control-button play-pause" id="playPauseBtn">
+                    <i class="fas fa-play" id="playPauseIcon"></i>
+                </button>
+                <button class="control-button" id="nextBtn"><i class="fas fa-step-forward"></i></button>
+                <button class="control-button"><i class="fas fa-redo"></i></button>
+            </div>
+            
+            <div class="progress-container">
+                <span class="time" id="currentTime">0:00</span>
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span class="time" id="duration">0:00</span>
+            </div>
+        </div>
+        
+        <div class="volume-container">
+            <i class="fas fa-volume-up volume-icon" id="volumeIcon"></i>
+            <div class="volume-bar" id="volumeBar">
+                <div class="volume-progress" id="volumeProgress"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
